@@ -14,3 +14,5 @@ def test_playwright_website(page: Page):
 
     # Print the page title
     print(page.title())
+
+ 
